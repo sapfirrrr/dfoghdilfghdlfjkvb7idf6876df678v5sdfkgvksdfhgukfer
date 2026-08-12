@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1011 Stom — имплантология и хирургия</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+<body>
+
+    <!-- ===== ХЕДЕР ===== -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">
+                <img src="logo.jpg" alt="1011 Stom" class="logo__img" />
+                <span class="logo__text">1011 STOM</span>
+            </a>
+            <div class="header__right">
+                <a href="tel:+74951234567" class="header__phone">
+                    <i class="fas fa-phone-alt"></i> +7 (495) 123-45-67
+                </a>
+                <a href="#appointment" class="btn btn--primary btn--small">Записаться</a>
+                <button class="burger" id="burger" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== ГЕРОЙ ===== -->
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__logo">
+                <img src="logo.jpg" alt="1011 Stom" class="hero__logo-img" />
+            </div>
+            <h1 class="hero__title">1011 STOM</h1>
+            <p class="hero__subtitle">Стоматология имплантологии и хирургии</p>
+            <p class="hero__desc">
+                Цифровые технологии, лазерная хирургия, гарантия 10 лет
+            </p>
+            <a href="#appointment" class="btn btn--large btn--primary">Записаться на приём</a>
+        </div>
+        <div class="hero__scroll">↓ листайте вниз</div>
+    </section>
+
+    <!-- ===== НАВИГАЦИОННЫЕ КАРТОЧКИ ===== -->
+    <section class="nav-cards">
+        <div class="container nav-cards__inner">
+            <a href="#about" class="nav-card">
+                <i class="fas fa-info-circle"></i>
+                <span>О клинике</span>
+            </a>
+            <a href="#services" class="nav-card">
+                <i class="fas fa-tooth"></i>
+                <span>Услуги</span>
+            </a>
+            <a href="#doctors" class="nav-card">
+                <i class="fas fa-user-md"></i>
+                <span>Врачи</span>
+            </a>
+            <a href="#news" class="nav-card">
+                <i class="fas fa-newspaper"></i>
+                <span>Акции</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== О КЛИНИКЕ ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">О клинике</h2>
+            <div class="about__inner">
+                <div class="about__text">
+                    <p>
+                        <strong>1011 Stom</strong> — это современный центр имплантологии и хирургической стоматологии.
+                        Мы специализируемся на сложных случаях, используя протоколы ведущих мировых
+                        производителей. Наша цель — восстановить не только зубы, но и уверенность в себе.
+                    </p>
+                    <ul class="about__list">
+                        <li><i class="fas fa-check-circle"></i> Операционный микроскоп</li>
+                        <li><i class="fas fa-check-circle"></i> Собственная зуботехническая лаборатория</li>
+                        <li><i class="fas fa-check-circle"></i> Анестезия без стресса</li>
+                    </ul>
+                </div>
+                <div class="about__stats">
+                    <div class="stat"><span class="stat__num">10 лет</span><span>успешной работы</span></div>
+                    <div class="stat"><span class="stat__num">4500+</span><span>пациентов</span></div>
+                    <div class="stat"><span class="stat__num">98%</span><span>рекомендуют</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== УСЛУГИ (СПИСОК) ===== -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Услуги и цены</h2>
+            <div class="services__list">
+                <div class="service-item">
+                    <span class="service-item__name">Имплантация (под ключ)</span>
+                    <span class="service-item__price">от 55 000 ₽</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-item__name">Костная пластика</span>
+                    <span class="service-item__price">от 25 000 ₽</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-item__name">Коронка на импланте</span>
+                    <span class="service-item__price">от 35 000 ₽</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-item__name">Виниры (1 зуб)</span>
+                    <span class="service-item__price">от 28 000 ₽</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-item__name">Лазерное удаление зуба</span>
+                    <span class="service-item__price">от 8 000 ₽</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-item__name">Отбеливание ZOOM</span>
+                    <span class="service-item__price">от 15 000 ₽</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ВРАЧИ (КАРУСЕЛЬ) ===== -->
+    <section class="doctors" id="doctors">
+        <div class="container">
+            <h2 class="section-title">Врачи</h2>
+            <div class="doctors__carousel" id="doctorsCarousel">
+                <div class="doctors__track" id="doctorsTrack">
+                    <div class="doctor-card">
+                        <div class="doctor-card__photo"><i class="fas fa-user-md"></i></div>
+                        <h3>Алексей Иванов</h3>
+                        <p>Хирург-имплантолог</p>
+                        <span>Стаж 15 лет</span>
+                    </div>
+                    <div class="doctor-card">
+                        <div class="doctor-card__photo"><i class="fas fa-user-md"></i></div>
+                        <h3>Мария Соколова</h3>
+                        <p>Ортопед</p>
+                        <span>Стаж 12 лет</span>
+                    </div>
+                    <div class="doctor-card">
+                        <div class="doctor-card__photo"><i class="fas fa-user-md"></i></div>
+                        <h3>Дмитрий Козлов</h3>
+                        <p>Терапевт-хирург</p>
+                        <span>Стаж 8 лет</span>
+                    </div>
+                    <div class="doctor-card">
+                        <div class="doctor-card__photo"><i class="fas fa-user-md"></i></div>
+                        <h3>Екатерина Новикова</h3>
+                        <p>Гигиенист</p>
+                        <span>Стаж 9 лет</span>
+                    </div>
+                </div>
+                <div class="doctors__controls">
+                    <button class="doctors__btn doctors__btn--prev" id="docPrev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="doctors__btn doctors__btn--next" id="docNext"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== НОВОСТИ И АКЦИИ ===== -->
+    <section class="news" id="news">
+        <div class="container">
+            <h2 class="section-title">Новости и акции</h2>
+            <div class="news__grid" id="newsGrid">
+                <!-- Заполняется из JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== КОНТАКТЫ ===== -->
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contacts__inner">
+                <div class="contacts__info">
+                    <p><i class="fas fa-map-pin"></i> г. Москва, ул. Ленинская, 1011</p>
+                    <p><i class="fas fa-phone-alt"></i> +7 (495) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@1011stom.ru</p>
+                    <p><i class="fas fa-clock"></i> Пн–Пт: 9:00–21:00, Сб: 10:00–17:00</p>
+                    <div class="contacts__socials">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contacts__map">
+                    <div class="map-placeholder">Схема проезда</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ФОРМА ЗАПИСИ ===== -->
+    <section class="appointment" id="appointment">
+        <div class="container">
+            <h2 class="section-title">Записаться на приём</h2>
+            <p class="appointment__subtitle">Оставьте заявку, и мы перезвоним в течение 15 минут</p>
+            <form class="appointment__form" id="appointmentForm">
+                <div class="form__group">
+                    <input type="text" id="name" placeholder="Имя *" required />
+                </div>
+                <div class="form__group">
+                    <input type="tel" id="phone" placeholder="Телефон *" required />
+                </div>
+                <div class="form__group form__group--full">
+                    <select id="service">
+                        <option value="">Направление</option>
+                        <option value="implantation">Имплантация</option>
+                        <option value="prosthetics">Протезирование</option>
+                        <option value="surgery">Хирургия</option>
+                        <option value="esthetics">Эстетика</option>
+                    </select>
+                </div>
+                <div class="form__group form__group--full">
+                    <textarea id="message" rows="3" placeholder="Комментарий..."></textarea>
+                </div>
+                <button type="submit" class="btn btn--large btn--full">Отправить заявку</button>
+                <p class="form__privacy">Нажимая кнопку, вы соглашаетесь с <a href="#" target="_blank">политикой обработки данных</a></p>
+            </form>
+            <div id="formSuccess" class="form__success hidden">
+                <i class="fas fa-check-circle"></i>
+                <p>Спасибо! Мы свяжемся с вами в ближайшее время.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ФУТЕР ===== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>&copy; 2026 Стоматология «1011 Stom»</p>
+            <a href="#" class="footer__policy">Политика конфиденциальности</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
